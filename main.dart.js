@@ -73674,7 +73674,7 @@ n=t.p
 m=A.b([],n)
 if(r&&s==null)m.push(p.zs(B.VX,"Ajouter une image",p.ga_H()))
 if(r&&s!=null)B.b.K(m,A.b([p.zs(B.W7,"Remplacer",p.ga_H()),p.zs(B.vx,"Retirer",p.gaB7())],n))
-if(k!=null)m.push(p.zs(B.W1,"Copier pour l\u2019IA",new A.aTk(p,k)))
+if(r&&k!=null)m.push(p.zs(B.W1,"Copier pour l\u2019IA",new A.aTk(p,k)))
 l=s==null
 q=!l
 if(q)m.push(p.zs(B.vA,"Imprimer des cartes",new A.aTl(p,a)))
